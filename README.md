@@ -7,7 +7,7 @@ Welcome to my [homelab-scripts](https://github.com/sendmebits/homelab-scripts/) 
 These scripts are versatile and can be used on any Linux system, including Proxmox hosts. Useful for a variety of common tasks.
 
 - `general/check_images.py`: Scans docker compose files and checks running containers for available updates.
-- `general/cleanup.sh`: General Linux cleanup script for Debian/Ubuntu that performs comprehensive system cleanup.
+- [`general/cleanup.sh`](docs/cleanup.md): Cleans obsolete APT archives and eligible dangling Docker images on Debian/Ubuntu guests; use `--dry-run` to report only.
 - `general/disk-health.sh`: Checks the health of specified disks using SMART data and logs errors or sends alerts.
 - `general/disk-host-full.sh`: Checks if disks are reaching a specified usage threshold and sends an email alert.
 
